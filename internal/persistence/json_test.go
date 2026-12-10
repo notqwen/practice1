@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"example.com/go-practice-01/internal/tasks"
+	"example.com/practice1/internal/tasks"
 )
 
 func TestRoundTripAndNextID(t *testing.T) {
